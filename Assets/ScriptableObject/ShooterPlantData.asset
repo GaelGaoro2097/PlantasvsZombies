@@ -22,3 +22,5 @@ MonoBehaviour:
   bulletPrefab: {fileID: 5261860752846108166, guid: 265799e4a92a92440bb05eefc9150dc3, type: 3}
   shootTime: 1
   fireRate: 2
+  numberOfBullets: 1
+  shotBulletsDelay: 0.2

@@ -1,11 +1,11 @@
 using UnityEngine;
 public abstract class AttackingPlant : Plant
 {
- protected DetectTarget detectTarget;
- private Health currentTarget;
- private bool canAttack;
- protected Health CurrentTarget => currentTarget;
- protected override void Awake()
+    protected DetectTarget detectTarget;
+    private Health currentTarget;
+    private bool canAttack;
+    protected Health CurrentTrget => currentTarget;
+    protected override void Awake()
     {
         base.Awake();
         detectTarget = GetComponent<DetectTarget>();
@@ -28,21 +28,21 @@ public abstract class AttackingPlant : Plant
     {
         detectTarget.SetActive(activate);
         detectTarget.OnTargetDetected -= OnTargetDetected;
-        if(activate)
-        detectTarget.OnTargetDetected += OnTargetDetected;
+        if (activate)
+            detectTarget.OnTargetDetected += OnTargetDetected;
     }
     private void OnTargetDetected(Health target)
     {
-        if(target == null || target == currentTarget || target.IsDead)
+        if (target == null || target == currentTarget || target.IsDead)
         {
             return;
         }
         currentTarget = target;
     }
-    private void Update() 
+    protected void Update()
     {
-        if(health.IsDead || !canAttack) return;
-        if(currentTarget == null || currentTarget.IsDead) return;
+        if (health.IsDead || !canAttack) return;
+        if (currentTarget == null || currentTarget.IsDead) return;
         canAttack = false;
         PerformAttack(currentTarget);
     }

@@ -1,33 +1,25 @@
 using UnityEngine;
 using System.Collections.Generic;
+
 public class CardsManager : MonoBehaviour
 {
-  [SerializeField]
-  private Transform cardsBar;
-  private List <GameObject> cards = new List<GameObject>();
-private void Awake() 
-{
-    foreach (Transform child in cardsBar)
-        {
-            cards.Add(child.gameObject);
-        }
-  }
- public void SetCards(PlantCardData[] plantCards)
+    [SerializeField]
+    private Transform cardsBar;
+    [SerializeField]
+    private SunManager sunManager;
+    [SerializeField]
+    private PlantCreator plantCreator;
+    public void SetCards(GameObject[] plantCards)
     {
-        foreach(GameObject card in cards)
+        foreach (GameObject plantCard in plantCards)
         {
-            for (int i=0; i< plantCards.Length; i++)
-            {
-                if(plantCards[i].cardPrefab.name == card.name)
-                {
-                    card.SetActive(true);
-                    break;
-                }
-                if(i== plantCards.Length - 1)
-                {
-                    card.SetActive(false);
-                }
-            }
+            GameObject cardObject = PoolManager.Instance.GetObject(plantCard, Vector3.zero);
+            cardObject.transform.SetParent(cardsBar);
+            cardObject.transform.localScale = Vector3.one;
+            PlantCard card = cardObject.GetComponent<PlantCard>();
+            card.SunManager = sunManager;
+            card.onPlantBought += plantCreator.SetObjectToPlace;
         }
     }
+
 }
