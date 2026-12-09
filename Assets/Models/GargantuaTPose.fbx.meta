@@ -3,7 +3,27 @@ guid: c8fc7a567a38a1041927f15e2c7db702
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_DEFAULT_EYES
+    second: {fileID: 2100000, guid: 8336cd4614e5e8f4f88d118148bf28b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_GARGANTUAN_BOTTOM
+    second: {fileID: 2100000, guid: 91c9a4870fbbdda4d8359e6d6abec5ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_GARGANTUAN_SKIN
+    second: {fileID: 2100000, guid: dfcf2e6d81414e94b8054eb807a95213, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_GARGANTUAN_TOP
+    second: {fileID: 2100000, guid: 758fa598639d19642b6084c933490a8a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
