@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections;
-
+ 
 public class Peashooter : AttackingPlant
 {
     [SerializeField]
@@ -25,6 +25,7 @@ public class Peashooter : AttackingPlant
         SoundManager.instance.Play(shooterPlantData.attackSound);
         StartCoroutine(AttackRoutine(target));
     }
+ 
     private IEnumerator AttackRoutine(Health target)
     {
         if (target == null || target.IsDead)

@@ -18,7 +18,7 @@ public abstract class AttackingPlant : Plant
     {
         currentTarget = null;
     }
-    protected void Initialize()
+    public override void Initialize()
     {
         base.Initialize();
         canAttack = true;
@@ -29,7 +29,7 @@ public abstract class AttackingPlant : Plant
         detectTarget.SetActive(activate);
         detectTarget.OnTargetDetected -= OnTargetDetected;
         if (activate)
-            detectTarget.OnTargetDetected += OnTargetDetected;
+        detectTarget.OnTargetDetected += OnTargetDetected;
     }
     private void OnTargetDetected(Health target)
     {

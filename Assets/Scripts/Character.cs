@@ -45,5 +45,3 @@ public class Character : MonoBehaviour
         gameObject.SetActive(false);
     }
 }
- 
- 

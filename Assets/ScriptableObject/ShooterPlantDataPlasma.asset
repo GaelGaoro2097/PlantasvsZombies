@@ -15,7 +15,7 @@ MonoBehaviour:
   appearSound: peashooter_appear
   attackSound: peashooter_shoot
   deathSound: peashooter_die
-  maxHealth: 100
+  maxHealth: 150
   damage: 25
   range: 15
   attackParticles: {fileID: 8805114278721641807, guid: 55f2b0f56c9f2704ebdc965def0a4297, type: 3}
