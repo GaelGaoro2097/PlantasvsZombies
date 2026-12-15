@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ef504f7fd2975c47bd4a7e123f59407, type: 3}
   m_Name: ShooterPlantMask
   m_EditorClassIdentifier: Assembly-CSharp::ShooterPlantData
-  appearSound: peashooter_appear
-  attackSound: peashooter_shoot
-  deathSound: peashooter_die
+  appearSound: Toxic_Appear
+  attackSound: Toxic_Attack
+  deathSound: Toxic_Die
   maxHealth: 200
   damage: 25
   range: 15
