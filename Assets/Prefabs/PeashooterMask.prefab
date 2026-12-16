@@ -138,7 +138,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 8905743626749900676}
   initialRotationY: 90
   blinkDuration: 3
-  price: 200
+  price: 100
   shooterPlantData: {fileID: 11400000, guid: b9db9ddb566946f4a97a64f11e497713, type: 2}
   shootPivot: {fileID: 5546272152207842003}
 --- !u!114 &6052294615826143064

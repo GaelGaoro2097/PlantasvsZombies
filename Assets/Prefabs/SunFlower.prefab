@@ -195,9 +195,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  onTakeDamage:
+  OnTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &7267461063657856372
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -213,7 +214,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 2244082090252809647}
   initialRotationY: 180
   blinkDuration: 3
-  price: 50
+  price: 25
   flowerData: {fileID: 11400000, guid: 77ea0fd8be4458e418d1d463da652339, type: 2}
   zoneDetector: {fileID: 340541570226691406}
 --- !u!1001 &597188908895453555

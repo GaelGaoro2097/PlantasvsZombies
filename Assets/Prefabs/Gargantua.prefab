@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 2746273308467574177}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.37, y: 1.13, z: 8.91}
+  m_LocalPosition: {x: -0.11, y: 0, z: 8.91}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -91,8 +91,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.69, y: 5.47, z: 2.62}
-  m_Center: {x: 0, y: 2.17, z: 0}
+  m_Size: {x: 2.69, y: 5.4699993, z: 1.729379}
+  m_Center: {x: 0, y: 2.17, z: -0.08821606}
 --- !u!114 &3186464856112667455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -142,13 +142,13 @@ MonoBehaviour:
     onHealthLost:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2785056396946713104}
-          m_TargetAssemblyTypeName: 
-          m_MethodName: 
-          m_Mode: 0
+        - m_Target: {fileID: 1408436258455658877}
+          m_TargetAssemblyTypeName: BigZombie, Assembly-CSharp
+          m_MethodName: Throw
+          m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -190,7 +190,7 @@ MonoBehaviour:
   zombieData: {fileID: 11400000, guid: d9046bf9dae8970409f62422d7e0790a, type: 2}
   prefabZombie: {fileID: 2754538138892758243, guid: 788fb3aeff8fb164db7fb28aa2fc34ec, type: 3}
   targetZone: {fileID: 8686992834987766470}
-  throwTime: 1
+  throwTime: 1.5
 --- !u!114 &4826333279123807893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204,7 +204,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThrowObject
   fromPosition: {fileID: 3300390669905959342}
-  throwSpeed: 5
+  throwSpeed: 10
   arcHeight: 1.5
 --- !u!114 &1170620593319818761
 MonoBehaviour:
@@ -248,7 +248,7 @@ Transform:
   m_GameObject: {fileID: 7843136055865196343}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.85, y: 3.97, z: 3.1}
+  m_LocalPosition: {x: -0.09, y: 3.38, z: 2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -348,7 +348,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8805626298831981498, guid: 92971aa24366ce34d99c2775190a12a4, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 1.18
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 8805626298831981498, guid: 92971aa24366ce34d99c2775190a12a4, type: 3}
       propertyPath: m_AnchoredPosition.y

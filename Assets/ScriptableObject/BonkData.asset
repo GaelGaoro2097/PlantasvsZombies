@@ -16,7 +16,7 @@ MonoBehaviour:
   attackSound: gritiyo
   deathSound: Die_Bonk
   maxHealth: 200
-  hitParticles: {fileID: 0}
+  hitParticles: {fileID: 897100797961375417, guid: 7acd02a6fc1c41b41985b16c95ef0500, type: 3}
   damage: 25
   range: 4
   attackRate: 1

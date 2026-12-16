@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 708b9ae2c14914e4da4d093a75d094d2, type: 3}
   m_Name: BigZombie
   m_EditorClassIdentifier: Assembly-CSharp::ZombieData
-  maxHealth: 100
+  maxHealth: 200
   moveSpeed: 0.5
-  damage: 25
+  damage: 200
   attackRange: 2
   attackCooldown: 2
   hitTime: 1

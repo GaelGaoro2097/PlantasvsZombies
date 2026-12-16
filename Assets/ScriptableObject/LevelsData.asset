@@ -153,4 +153,4 @@ MonoBehaviour:
     - {fileID: 5577698027848106484, guid: d99dc227e0e656a41830ef2376d85734, type: 3}
     - {fileID: 8809270567101913497, guid: c8422d912e21fde458f0ec5a374fce73, type: 3}
     skyboxMaterial: {fileID: 2100000, guid: 39d27e80110a983468075fd1868610d7, type: 2}
-  currentIndex: 0
+  currentIndex: 4
