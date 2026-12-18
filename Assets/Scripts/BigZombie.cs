@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+
 public class BigZombie : Zombie
 {
     [SerializeField]
@@ -22,7 +23,7 @@ public class BigZombie : Zombie
     }
     protected override void Update()
     {
-        if(isThrowing) return;
+        if (isThrowing) return;
         base.Update();
     }
     public void Throw()
